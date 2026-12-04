@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zahra Zakiyah Kaltsum – Portofolio</title>
+<meta name="description" content="Portofolio Zahra Zakiyah Kaltsum, mahasiswa Teknik Informatika UNNES: software development dan machine learning.">
+<style>
+:root{
+  --bg:#fafaf7;--card:#ffffff;--text:#1c1d21;--muted:#5d6068;--line:#e4e4de;--accent:#2f6f5e;--chip:#eaf2ee;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#131517;--card:#1b1e21;--text:#ecece8;--muted:#a3a6ad;--line:#2d3136;--accent:#6fcab0;--chip:#1f2b27;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#131517;--card:#1b1e21;--text:#ecece8;--muted:#a3a6ad;--line:#2d3136;--accent:#6fcab0;--chip:#1f2b27;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+main{max-width:820px;margin:0 auto;padding:0 20px 56px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:22px 0;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+.hero{padding:36px 0 28px}
+.badge{display:inline-block;font-size:.82rem;padding:4px 12px;border-radius:99px;background:var(--chip);color:var(--accent);margin-bottom:16px}
+h1{font-size:clamp(2rem,6vw,2.9rem);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:1.1rem;margin:0 0 22px;max-width:60ch}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+section{padding:34px 0 6px}
+h2{font-size:1.35rem;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.meta{color:var(--muted);font-size:.86rem;margin:0 0 10px}
+.card p{margin:0 0 12px;font-size:.96rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.tags li{font-size:.78rem;padding:3px 10px;border-radius:99px;background:var(--chip);color:var(--accent)}
+.links a{font-size:.92rem;margin-right:14px}
+dl{margin:0}
+dt{font-weight:700;margin-top:12px}
+dd{margin:2px 0 0;color:var(--muted)}
+ul.plain{margin:0;padding-left:18px}
+ul.plain li{margin-bottom:8px}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="#tentang">Tentang</a>
+  <a href="#proyek">Proyek</a>
+  <a href="#keterampilan">Keterampilan</a>
+  <a href="#pengalaman">Pengalaman</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+
+<header class="hero">
+  <span class="badge">Terbuka untuk magang semester 6</span>
+  <h1>Zahra Zakiyah Kaltsum</h1>
+  <p class="sub">Mahasiswa S1 Teknik Informatika Universitas Negeri Semarang (UNNES) dengan minat pada pengembangan perangkat lunak dan Machine Learning.</p>
+  <div class="btns">
+    <a class="btn primary" href="#proyek">Lihat proyek</a>
+    <a class="btn" href="https://github.com/ZahraKaltsum" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/zahrazakiyahkaltsum/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<section id="tentang">
+  <h2>Tentang</h2>
+  <p>Semester 5 dengan IPK 3,88. Berpengalaman membangun aplikasi web, mengolah data, serta menerapkan model Machine Learning dengan Python. Terbiasa bekerja dalam tim menggunakan Git dan GitHub, dan senang mempelajari teknologi baru.</p>
+</section>
+
+<section id="proyek">
+  <h2>Proyek</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Sistem Informasi Penggajian Konveksi</h3>
+      <p class="meta">Proyek akhir Pemrograman Web · 2026 · Tim · PIC Modul Absensi</p>
+      <p>Membangun modul absensi secara mandiri: pengelolaan data kehadiran, validasi jam kerja, perhitungan keterlambatan dan lembur, termasuk shift lintas hari.</p>
+      <ul class="tags"><li>Go</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>Git</li></ul>
+      <div class="links"><a href="https://github.com/ZahraKaltsum/penggajian-konveksi" target="_blank" rel="noopener">Kode di GitHub</a></div>
+    </article>
+    <article class="card">
+      <h3>HeartCheck</h3>
+      <p class="meta">Mata kuliah Matematika Diskrit · 2025 · Tim</p>
+      <p>Website prediksi risiko penyakit jantung. Mengolah dataset kesehatan dari Kaggle dan menerapkan Random Forest, lalu mengintegrasikannya ke website.</p>
+      <ul class="tags"><li>Python</li><li>Random Forest</li><li>Google Colab</li><li>JavaScript</li></ul>
+      <div class="links"><a href="https://heartcheck.vercel.app/" target="_blank" rel="noopener">Buka website</a></div>
+    </article>
+    <article class="card">
+      <h3>Deteksi Kematangan Buah dengan YOLOv8</h3>
+      <p class="meta">Riset Teknologi Informasi · 2026 · Individu</p>
+      <p>Optimalisasi YOLOv8 untuk deteksi kematangan buah multikelas pada citra stroberi memakai Data Augmentation dan Transfer Learning, disajikan lewat aplikasi Streamlit.</p>
+      <ul class="tags"><li>Python</li><li>YOLOv8</li><li>Streamlit</li><li>Data Augmentation</li><li>Transfer Learning</li></ul>
+      <div class="links"><a href="https://github.com/ZahraKaltsum/IniBuah" target="_blank" rel="noopener">Kode di GitHub</a></div>
+    </article>
+    <article class="card">
+      <h3>Game Edukasi SDGs</h3>
+      <p class="meta">Pengembangan Game · 2026 · Tim</p>
+      <p>Game edukasi bertema kebersihan lingkungan dan pelestarian air. Merancang mekanik permainan Desa 2, menyeleksi aset, serta membuat menu utama dan pengaturan.</p>
+      <ul class="tags"><li>Unity</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="keterampilan">
+  <h2>Keterampilan</h2>
+  <dl>
+    <dt>Programming &amp; Web Development</dt><dd>Python, Go, PHP, JavaScript, HTML, CSS</dd>
+    <dt>Machine Learning &amp; Data Processing</dt><dd>Data Preprocessing, YOLOv8, Random Forest, Data Augmentation, Transfer Learning</dd>
+    <dt>Tools &amp; Database</dt><dd>MySQL, Git, GitHub, Google Colab, Streamlit, Unity</dd>
+    <dt>Office &amp; Soft Skills</dt><dd>Microsoft Excel, Word, PowerPoint, Canva, Kerja Tim, Komunikasi</dd>
+  </dl>
+</section>
+
+<section id="pengalaman">
+  <h2>Pengalaman &amp; Prestasi</h2>
+  <ul class="plain">
+    <li><strong>Medali Perak – PKM AMLI 2026</strong>, skema Gagasan Futuristik Tertulis (GFT), anggota tim.</li>
+    <li><strong>Hak Cipta NAVIBOX (Karya Tulis), 2026</strong>, tercatat di Kementerian Hukum Republik Indonesia.</li>
+    <li><strong>Bendahara 1, I-Secret UNNES</strong> (2026 – sekarang): administrasi, pencatatan keuangan, dan anggaran organisasi.</li>
+    <li><strong>Volunteer Divisi Kesehatan, Interface HIMA Ilmu Komputer UNNES</strong> (2025).</li>
+  </ul>
+</section>
+
+<section id="kontak">
+  <h2>Kontak</h2>
+  <p>Demak, Jawa Tengah · bersedia ditempatkan di Semarang.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:zahrakltsm08@gmail.com">zahrakltsm08@gmail.com</a>
+    <a class="btn" href="https://github.com/ZahraKaltsum" target="_blank" rel="noopener">github.com/ZahraKaltsum</a>
+    <a class="btn" href="https://www.linkedin.com/in/zahrazakiyahkaltsum/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<footer>© 2026 Zahra Zakiyah Kaltsum</footer>
+</main>
+</body>
+</html>
